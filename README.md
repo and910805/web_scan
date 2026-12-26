@@ -8,6 +8,12 @@ WeakScan is a website and API weak-scanning platform built as an async job syste
 - `Dockerfile`: backend image for Django web and Celery worker
 - `docker-compose.yml`: local development stack
 
+## Reading a report responsibly
+
+A completed job tells you that processing ended. It does not establish that a service is secure. A reviewer should record which observations were confirmed, which are still uncertain and which parts of the agreed scope were outside the review.
+
+Before sharing a PDF, remove private URLs, identifiers, credentials and any customer information. Keep unredacted reports in an approved location with a named owner and a retention period. The [roadmap](ROADMAP.md) describes planned work, which may differ from the current release.
+
 ## What It Does
 
 Current scan modes:
